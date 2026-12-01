@@ -1,0 +1,1 @@
+print("products file is created")
